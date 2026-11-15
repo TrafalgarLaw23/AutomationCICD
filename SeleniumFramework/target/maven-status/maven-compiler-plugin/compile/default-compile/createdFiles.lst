@@ -1,0 +1,8 @@
+Administrator\SeleniumFramework\POM\CatalogPage.class
+Administrator\SeleniumFramework\resources\ExtentReporterNG.class
+Administrator\SeleniumFramework\AbstractComponent\AbstractComponent.class
+Administrator\SeleniumFramework\POM\OrderPage.class
+Administrator\SeleniumFramework\POM\ConfirmationPage.class
+Administrator\SeleniumFramework\POM\LandingPage.class
+Administrator\SeleniumFramework\POM\CheckoutPage.class
+Administrator\SeleniumFramework\POM\CartPage.class
