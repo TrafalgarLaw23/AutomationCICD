@@ -1,6 +1,6 @@
-# Created at 2026-11-15T16:59:06.369
+# Created at 2026-11-28T19:25:05.201
 java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because "driver" is null
-	at Administrator.SeleniumFramework.TestComponent.BaseTest.takeScreenshot(BaseTest.java:86)
+	at Administrator.SeleniumFramework.TestComponent.BaseTest.takeScreenshot(BaseTest.java:92)
 	at Administrator.SeleniumFramework.TestComponent.Listerners.onTestFailure(Listerners.java:50)
 	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
 	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:296)
@@ -8,7 +8,7 @@ java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.TakesScreensh
 	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
 	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
 	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
 	at org.testng.TestRunner.privateRun(TestRunner.java:744)
 	at org.testng.TestRunner.run(TestRunner.java:616)
 	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
