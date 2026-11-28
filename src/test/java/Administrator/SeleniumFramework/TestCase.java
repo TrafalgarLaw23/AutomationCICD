@@ -18,7 +18,8 @@ import Administrator.SeleniumFramework.POM.LandingPage;
 import Administrator.SeleniumFramework.POM.OrderPage;
 import Administrator.SeleniumFramework.TestComponent.BaseTest;
 
-public class TestCase extends BaseTest {
+public class TestCase extends BaseTest 
+{
 
 	@Test(dataProvider= "data",groups = {"purchase"}, retryAnalyzer=RetryAnalyzer.class)
 	public void placeOrder(HashMap<String,String> input) throws IOException, InterruptedException  {
